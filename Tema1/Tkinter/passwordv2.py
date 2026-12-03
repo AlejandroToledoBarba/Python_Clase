@@ -13,7 +13,6 @@ estudiantes = {
     "vox":"victoria",
     "psoe":"huida",
     "moi":"vr",
-    "pompillo":"escopeta",
 }
 
 
@@ -38,9 +37,9 @@ def clicked():
     password = passwordentry.get()
 
     if user in estudiantes and estudiantes[user] == password: #usuario en usuario y usuarios en usuario de usuarios
-        messagebox.showinfo("Tito Calderon","Asertaste weee")
+        messagebox.showinfo("Tito Calderon","Acertaste broo")
     else:
-        messagebox.showerror("Pero que pollas chaval","Fasharte weon xuxa tu mare")
+        messagebox.showerror("Pero que dices loco","Usuario o contraseña incorrectos")
 
     # if user == "pochi" and password == "6768":
     #     comprobacion.config(text="Asertaste we, te prendio la compu")
@@ -55,7 +54,7 @@ def newuser():
     password = passwordentry.get()
     estudiantes[user] = password
     if user == "" or password == "":
-        messagebox.showerror("Pero que pollas chaval","Chee pero sacale fotooo")
+        messagebox.showerror("No se ha creado el usuario","Usuario o contraseña vacios")
     else:
         estudiantes[user] = password
         messagebox.showinfo("Tito Calderon","Usuario creado mi lidel")
@@ -73,6 +72,6 @@ def delete():
     else:
         messagebox.showerror("Pero que pollas chaval","Chee pero que desis, no esiste")
 
-btndelete = Button(window, text="Clica borrar el usuario", command=newuser)
+btndelete = Button(window, text="Clica borrar el usuario", command=delete)
 btndelete.grid(column=4, row=3)
 window.mainloop()
